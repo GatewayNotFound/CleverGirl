@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clevergirl-osint"
+version = "2.0.0"
+requires-python = ">=3.11"
+dependencies = ["reportlab>=3.6"]
+readme = "README.md"
+license = {file="LICENSE"}
+[project.scripts]
+clevergirl = "clevergirl.__main__:main"
+clevergirl-osint = "clevergirl.__main__:main"
+[tool.setuptools]
+packages = ["clevergirl"]
